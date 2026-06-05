@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Romance Lingerie – Seu Poder é…</title>
+<meta name="description" content="Romance Lingerie – Seu Poder é… Lingerie feminina premium. Desperte sua beleza e confiança. Envio para todo o Brasil.">
+<meta name="keywords" content="lingerie, baby doll, conjunto sensual, moda intima, Romance Lingerie">
+<meta property="og:title" content="Romance Lingerie – Seu Poder é…">
+<meta property="og:description" content="Desperte sua beleza e confiança com a Romance Lingerie. Lingerie premium com envio para todo o Brasil.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{--rosa:#E91E8C;--rosa-claro:#F8A5C2;--rosa-pastel:#FCE4EC;--preto:#1A1A1A;--preto-suave:#2D2D2D;--branco:#FFFFFF;--branco-suave:#FAFAFA;--dourado:#D4AF37;--verde:#25D366;--verde-escuro:#128C7E;--sombra:0 8px 32px rgba(0,0,0,0.12);--sombra-hover:0 16px 48px rgba(0,0,0,0.18);--transicao:all 0.4s cubic-bezier(0.4,0,0.2,1)}
+[data-theme="dark"]{--preto:#F0F0F0;--preto-suave:#CCCCCC;--branco:#0A0A0A;--branco-suave:#121212}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;background:var(--branco);color:var(--preto);overflow-x:hidden;transition:var(--transicao)}
+h1,h2,h3,h4{font-family:'Playfair Display',serif}
+.header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,0.95);backdrop-filter:blur(20px);border-bottom:1px solid rgba(233,30,140,0.1);transition:var(--transicao)}
+.header.scrolled{box-shadow:var(--sombra)}
+.header-inner{max-width:1400px;margin:0 auto;padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:80px}
+.logo{display:flex;align-items:center;gap:0.5rem;text-decoration:none}
+.logo-icon{width:45px;height:45px;background:linear-gradient(135deg,var(--rosa),var(--dourado));border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-size:1.3rem;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.logo-text{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--preto);line-height:1.2}
+.logo-text span{display:block;font-size:0.75rem;font-family:'Poppins',sans-serif;font-weight:400;color:var(--rosa);letter-spacing:2px;text-transform:uppercase}
+.nav-desktop{display:flex;gap:2.5rem;list-style:none}
+.nav-desktop a{text-decoration:none;color:var(--preto);font-weight:500;font-size:0.95rem;position:relative;padding:0.5rem 0;transition:var(--transicao)}
+.nav-desktop a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:linear-gradient(90deg,var(--rosa),var(--dourado));transition:var(--transicao)}
+.nav-desktop a:hover::after,.nav-desktop a.active::after{width:100%}
+.nav-desktop a:hover{color:var(--rosa)}
+.header-actions{display:flex;align-items:center;gap:1rem}
+.theme-toggle{background:none;border:2px solid var(--rosa);color:var(--rosa);width:40px;height:40px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:var(--transicao)}
+.theme-toggle:hover{background:var(--rosa);color:white;transform:rotate(180deg)}
+.menu-toggle{display:none;background:none;border:none;font-size:1.5rem;color:var(--preto);cursor:pointer}
+.mobile-menu{position:fixed;top:0;right:-100%;width:80%;max-width:350px;height:100vh;background:var(--branco);z-index:1001;padding:2rem;transition:var(--transicao);box-shadow:-10px 0 40px rgba(0,0,0,0.2)}
+.mobile-menu.open{right:0}
+.mobile-menu-close{background:none;border:none;font-size:1.5rem;color:var(--preto);cursor:pointer;margin-bottom:2rem}
+.mobile-menu ul{list-style:none}
+.mobile-menu li{margin-bottom:1.5rem}
+.mobile-menu a{text-decoration:none;color:var(--preto);font-size:1.1rem;font-weight:500;display:flex;align-items:center;gap:1rem}
+.mobile-menu a i{color:var(--rosa);width:24px}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:1000;opacity:0;visibility:hidden;transition:var(--transicao)}
+.overlay.active{opacity:1;visibility:visible}
+.hero{margin-top:80px;min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--rosa-pastel) 0%,var(--branco) 50%,var(--rosa-pastel) 100%)}
+.hero::before{content:'';position:absolute;top:-50%;right:-20%;width:800px;height:800px;background:radial-gradient(circle,rgba(233,30,140,0.08) 0%,transparent 70%);animation:float 8s ease-in-out infinite}
+.hero::after{content:'';position:absolute;bottom:-30%;left:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(212,175,55,0.06) 0%,transparent 70%);animation:float 10s ease-in-out infinite reverse}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-30px) rotate(5deg)}}
+.hero-inner{max-width:1400px;margin:0 auto;padding:4rem 2rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;position:relative;z-index:1}
+.hero-content{animation:slideInLeft 1s ease-out}
+@keyframes slideInLeft{from{opacity:0;transform:translateX(-50px)}to{opacity:1;transform:translateX(0)}}
+.hero-tag{display:inline-block;background:linear-gradient(135deg,var(--rosa),var(--dourado));color:white;padding:0.5rem 1.5rem;border-radius:50px;font-size:0.85rem;font-weight:600;text-transform:uppercase;letter-spacing:2px;margin-bottom:1.5rem;box-shadow:0 4px 15px rgba(233,30,140,0.3)}
+.hero h1{font-size:3.5rem;line-height:1.1;margin-bottom:1.5rem;color:var(--preto)}
+.hero h1 .highlight{background:linear-gradient(135deg,var(--rosa),var(--dourado));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{font-size:1.2rem;color:var(--preto-suave);margin-bottom:2.5rem;line-height:1.8;max-width:500px}
+.btn-whatsapp{display:inline-flex;align-items:center;gap:0.75rem;background:linear-gradient(135deg,var(--verde),var(--verde-escuro));color:white;padding:1.2rem 2.5rem;border-radius:50px;text-decoration:none;font-weight:600;font-size:1.1rem;box-shadow:0 8px 25px rgba(37,211,102,0.3);transition:var(--transicao);border:none;cursor:pointer}
+.btn-whatsapp:hover{transform:translateY(-3px);box-shadow:0 12px 35px rgba(37,211,102,0.4)}
+.btn-whatsapp i{font-size:1.3rem}
+.hero-stats{display:flex;gap:2rem;margin-top:3rem}
+.stat-item{text-align:center}
+.stat-item .number{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--rosa)}
+.stat-item .label{font-size:0.85rem;color:var(--preto-suave)}
+.hero-images{position:relative;animation:slideInRight 1s ease-out}
+@keyframes slideInRight{from{opacity:0;transform:translateX(50px)}to{opacity:1;transform:translateX(0)}}
+.hero-carousel{position:relative;width:100%;height:600px;border-radius:30px;overflow:hidden;box-shadow:var(--sombra)}
+.hero-carousel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease-in-out}
+.hero-carousel img.active{opacity:1}
+.hero-carousel-dots{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);display:flex;gap:0.5rem;z-index:2}
+.dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.5);cursor:pointer;transition:var(--transicao)}
+.dot.active{background:white;width:30px;border-radius:5px}
+.floating-card{position:absolute;background:white;padding:1rem 1.5rem;border-radius:15px;box-shadow:var(--sombra);display:flex;align-items:center;gap:0.75rem;animation:floatCard 3s ease-in-out infinite}
+.floating-card.card-1{top:10%;left:-30px;animation-delay:0s}
+.floating-card.card-2{bottom:15%;right:-20px;animation-delay:1.5s}
+@keyframes floatCard{0%,100%{transform:translateY(0)}50%{transform:translateY(-15px)}}
+.floating-card i{color:var(--rosa);font-size:1.5rem}
+.floating-card span{font-weight:600;font-size:0.9rem}
+section{padding:6rem 2rem;position:relative}
+.section-header{text-align:center;margin-bottom:4rem}
+.section-header h2{font-size:2.8rem;margin-bottom:1rem;color:var(--preto)}
+.section-header h2 .highlight{background:linear-gradient(135deg,var(--rosa),var(--dourado));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.section-header p{color:var(--preto-suave);font-size:1.1rem;max-width:600px;margin:0 auto}
+.section-line{width:80px;height:4px;background:linear-gradient(90deg,var(--rosa),var(--dourado));margin:1rem auto 0;border-radius:2px}
+.produtos{background:var(--branco-suave)}
+.produtos-tabs{display:flex;justify-content:center;gap:1rem;margin-bottom:3rem;flex-wrap:wrap}
+.tab-btn{padding:0.75rem 1.5rem;border:2px solid var(--rosa);background:transparent;color:var(--rosa);border-radius:50px;cursor:pointer;font-weight:500;transition:var(--transicao);font-family:'Poppins',sans-serif}
+.tab-btn:hover,.tab-btn.active{background:var(--rosa);color:white;transform:translateY(-2px);box-shadow:0 5px 20px rgba(233,30,140,0.3)}
+.produtos-grid{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:2rem}
+.produto-card{background:var(--branco);border-radius:20px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.08);transition:var(--transicao);position:relative}
+.produto-card:hover{transform:translateY(-10px);box-shadow:var(--sombra-hover)}
+.produto-badge{position:absolute;top:15px;left:15px;background:linear-gradient(135deg,var(--rosa),var(--dourado));color:white;padding:0.4rem 1rem;border-radius:50px;font-size:0.75rem;font-weight:600;z-index:2}
+.produto-img{position:relative;height:320px;overflow:hidden}
+.produto-img img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s ease}
+.produto-card:hover .produto-img img{transform:scale(1.1)}
+.produto-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.6) 0%,transparent 60%);opacity:0;transition:var(--transicao);display:flex;align-items:flex-end;justify-content:center;padding-bottom:1.5rem}
+.produto-card:hover .produto-overlay{opacity:1}
+.produto-info{padding:1.5rem}
+.produto-nome{font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:0.5rem;color:var(--preto)}
+.produto-preco{font-size:1.4rem;font-weight:700;color:var(--rosa);margin-bottom:1rem}
+.produto-preco .old{font-size:0.95rem;color:#999;text-decoration:line-through;margin-left:0.5rem;font-weight:400}
+.btn-comprar{width:100%;display:flex;align-items:center;justify-content:center;gap:0.5rem;background:linear-gradient(135deg,var(--verde),var(--verde-escuro));color:white;padding:0.9rem;border-radius:12px;text-decoration:none;font-weight:600;transition:var(--transicao);border:none;cursor:pointer;font-size:0.95rem}
+.btn-comprar:hover{transform:scale(1.02);box-shadow:0 5px 20px rgba(37,211,102,0.3)}
+.por-que{background:var(--branco)}
+.features-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem}
+.feature-card{background:var(--branco-suave);padding:2.5rem;border-radius:20px;text-align:center;transition:var(--transicao);border:1px solid rgba(233,30,140,0.1)}
+.feature-card:hover{transform:translateY(-5px);box-shadow:var(--sombra);border-color:var(--rosa)}
+.feature-icon{width:70px;height:70px;background:linear-gradient(135deg,var(--rosa-pastel),var(--rosa-claro));border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:1.8rem;color:var(--rosa);transition:var(--transicao)}
+.feature-card:hover .feature-icon{background:linear-gradient(135deg,var(--rosa),var(--dourado));color:white;transform:rotateY(360deg)}
+.feature-card h3{font-size:1.3rem;margin-bottom:0.75rem;color:var(--preto)}
+.feature-card p{color:var(--preto-suave);line-height:1.7}
+.depoimentos{background:linear-gradient(135deg,var(--rosa-pastel),var(--branco-suave))}
+.depoimentos-carousel{max-width:1000px;margin:0 auto;position:relative}
+.depoimentos-wrapper{display:flex;gap:2rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1rem;scrollbar-width:none}
+.depoimentos-wrapper::-webkit-scrollbar{display:none}
+.depoimento-card{min-width:320px;background:var(--branco);padding:2.5rem;border-radius:20px;box-shadow:0 4px 20px rgba(0,0,0,0.08);scroll-snap-align:start;transition:var(--transicao)}
+.depoimento-card:hover{transform:translateY(-5px);box-shadow:var(--sombra)}
+.stars{color:var(--dourado);font-size:1.1rem;margin-bottom:1rem}
+.depoimento-text{font-style:italic;color:var(--preto-suave);line-height:1.8;margin-bottom:1.5rem;font-size:1rem}
+.depoimento-author{display:flex;align-items:center;gap:1rem}
+.author-avatar{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--rosa),var(--dourado));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:1.2rem}
+.author-info h4{font-size:1rem;color:var(--preto)}
+.author-info span{font-size:0.85rem;color:var(--rosa)}
+.instagram{background:var(--branco)}
+.instagram-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem}
+.insta-item{position:relative;aspect-ratio:1;border-radius:15px;overflow:hidden;cursor:pointer}
+.insta-item img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s ease}
+.insta-item:hover img{transform:scale(1.1)}
+.insta-overlay{position:absolute;inset:0;background:rgba(233,30,140,0.7);display:flex;align-items:center;justify-content:center;opacity:0;transition:var(--transicao)}
+.insta-item:hover .insta-overlay{opacity:1}
+.insta-overlay i{color:white;font-size:2rem}
+.instagram-cta{text-align:center;margin-top:3rem}
+.btn-instagram{display:inline-flex;align-items:center;gap:0.75rem;background:linear-gradient(135deg,#833AB4,#FD1D1D,#F77737);color:white;padding:1rem 2rem;border-radius:50px;text-decoration:none;font-weight:600;transition:var(--transicao)}
+.btn-instagram:hover{transform:translateY(-3px);box-shadow:0 8px 25px rgba(131,58,180,0.3)}
+.sobre{background:var(--branco-suave)}
+.sobre-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.sobre-img{position:relative;border-radius:30px;overflow:hidden;box-shadow:var(--sombra)}
+.sobre-img img{width:100%;height:500px;object-fit:cover}
+.sobre-img::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(233,30,140,0.2),transparent)}
+.sobre-content h2{font-size:2.5rem;margin-bottom:1.5rem;color:var(--preto)}
+.sobre-content p{color:var(--preto-suave);line-height:1.9;margin-bottom:1.5rem;font-size:1.05rem}
+.sobre-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2rem}
+.sobre-stat{text-align:center;padding:1rem;background:var(--branco);border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,0.05)}
+.sobre-stat .num{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--rosa)}
+.sobre-stat .txt{font-size:0.85rem;color:var(--preto-suave)}
+.contato{background:var(--branco)}
+.contato-inner{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.contato-info h2{font-size:1.8rem;margin-bottom:1.5rem;color:var(--preto)}
+.contato-item{display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.5rem}
+.contato-item i{width:45px;height:45px;background:var(--rosa-pastel);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--rosa);font-size:1.1rem;flex-shrink:0}
+.contato-item h4{font-size:1rem;margin-bottom:0.25rem;color:var(--preto)}
+.contato-item a{color:var(--rosa);text-decoration:none}
+.contato-item a:hover{text-decoration:underline}
+.contato-form{background:var(--branco-suave);padding:2.5rem;border-radius:20px;box-shadow:0 4px 20px rgba(0,0,0,0.08)}
+.contato-form h3{margin-bottom:1.2rem}
+.form-group{margin-bottom:1.2rem}
+.form-group label{display:block;margin-bottom:0.5rem;font-weight:500;color:var(--preto);font-size:0.95rem}
+.form-group input,.form-group textarea{width:100%;padding:1rem;border:2px solid rgba(233,30,140,0.2);border-radius:12px;background:var(--branco);color:var(--preto);font-family:'Poppins',sans-serif;font-size:1rem;transition:var(--transicao)}
+.form-group input:focus,.form-group textarea:focus{outline:none;border-color:var(--rosa);box-shadow:0 0 0 4px rgba(233,30,140,0.1)}
+.form-group textarea{min-height:120px;resize:vertical}
+.btn-submit{width:100%;padding:1rem;background:linear-gradient(135deg,var(--rosa),var(--dourado));color:white;border:none;border-radius:12px;font-weight:600;font-size:1rem;cursor:pointer;transition:var(--transicao);font-family:'Poppins',sans-serif}
+.btn-submit:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(233,30,140,0.3)}
+.footer{background:var(--preto);color:var(--branco);padding:4rem 2rem 2rem}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.footer-brand h3{color:var(--branco);margin-bottom:1rem}
+.footer-brand p{color:rgba(255,255,255,0.7);line-height:1.8;margin-bottom:1.5rem}
+.footer-social{display:flex;gap:1rem}
+.footer-social a{width:40px;height:40px;background:rgba(255,255,255,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;text-decoration:none;transition:var(--transicao)}
+.footer-social a:hover{background:var(--rosa);transform:translateY(-3px)}
+.footer-col h4{font-size:1.1rem;margin-bottom:1.5rem;color:var(--dourado)}
+.footer-col ul{list-style:none}
+.footer-col li{margin-bottom:0.75rem}
+.footer-col a{color:rgba(255,255,255,0.7);text-decoration:none;transition:var(--transicao)}
+.footer-col a:hover{color:var(--rosa);padding-left:5px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.1);padding-top:2rem;text-align:center;color:rgba(255,255,255,0.5);font-size:0.9rem}
+.footer-bottom a{color:var(--rosa)}
+.whatsapp-float{position:fixed;bottom:30px;right:30px;z-index:999;animation:pulse-float 2s infinite}
+@keyframes pulse-float{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+.whatsapp-float a{display:flex;align-items:center;gap:0.75rem;background:linear-gradient(135deg,var(--verde),var(--verde-escuro));color:white;padding:1rem 1.5rem;border-radius:50px;text-decoration:none;font-weight:600;box-shadow:0 8px 25px rgba(37,211,102,0.3);transition:var(--transicao)}
+.whatsapp-float a:hover{transform:translateY(-5px);box-shadow:0 12px 35px rgba(37,211,102,0.4)}
+.whatsapp-float i{font-size:1.5rem}
+.whatsapp-float span{white-space:nowrap}
+.back-to-top{position:fixed;bottom:100px;right:30px;width:45px;height:45px;background:linear-gradient(135deg,var(--rosa),var(--dourado));color:white;border:none;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.2rem;opacity:0;visibility:hidden;transition:var(--transicao);z-index:998;box-shadow:0 4px 15px rgba(233,30,140,0.3)}
+.back-to-top.visible{opacity:1;visibility:visible}
+.back-to-top:hover{transform:translateY(-3px)}
+.reveal{opacity:0;transform:translateY(30px);transition:all 0.8s ease-out}
+.reveal.active{opacity:1;transform:translateY(0)}
+@media (max-width:1024px){.hero-inner{gap:2rem}.hero h1{font-size:2.8rem}.hero-carousel{height:500px}}
+@media (max-width:768px){.nav-desktop{display:none}.menu-toggle{display:block}.hero-inner{grid-template-columns:1fr;text-align:center}.hero-content{order:2}.hero-images{order:1;margin-bottom:2rem}.hero h1{font-size:2.2rem}.hero p{margin:0 auto 2rem;max-width:500px}.hero-stats{justify-content:center}.hero-carousel{height:400px}.floating-card{display:none}.section-header h2{font-size:2rem}.sobre-inner,.contato-inner{grid-template-columns:1fr}.sobre-img{order:-1;margin-bottom:2rem}.sobre-img img{height:350px}.sobre-stats{grid-template-columns:1fr 1fr}.footer-inner{grid-template-columns:1fr;text-align:center}.footer-social{justify-content:center}.whatsapp-float span{display:none}.whatsapp-float a{padding:1rem;border-radius:50%}.back-to-top{bottom:100px;right:20px}}
+@media (max-width:480px){.hero h1{font-size:1.8rem}.hero-carousel{height:300px}.produtos-grid{grid-template-columns:1fr}.features-grid{grid-template-columns:1fr}.sobre-stats{grid-template-columns:1fr}.depoimento-card{min-width:280px}.instagram-grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header class="header" id="header">
+<div class="header-inner">
+<a href="#" class="logo">
+<div class="logo-icon"><i class="fas fa-heart"></i></div>
+<div class="logo-text">Romance Lingerie<span>Seu Poder é…</span></div>
+</a>
+<nav>
+<ul class="nav-desktop">
+<li><a href="#inicio" class="active">Início</a></li>
+<li><a href="#catalogo">Catálogo</a></li>
+<li><a href="#conjuntos">Conjuntos</a></li>
+<li><a href="#babydolls">Baby Dolls</a></li>
+<li><a href="#promocoes">Promoções</a></li>
+<li><a href="#depoimentos">Depoimentos</a></li>
+<li><a href="#sobre">Sobre Nós</a></li>
+<li><a href="#contato">Contato</a></li>
+</ul>
+</nav>
+<div class="header-actions">
+<button class="theme-toggle" id="themeToggle" title="Alternar tema"><i class="fas fa-moon"></i></button>
+<button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+</div>
+</div>
+</header>
+
+<div class="overlay" id="overlay"></div>
+<div class="mobile-menu" id="mobileMenu">
+<button class="mobile-menu-close" id="menuClose"><i class="fas fa-times"></i></button>
+<ul>
+<li><a href="#inicio"><i class="fas fa-home"></i> Início</a></li>
+<li><a href="#catalogo"><i class="fas fa-book"></i> Catálogo</a></li>
+<li><a href="#conjuntos"><i class="fas fa-star"></i> Conjuntos</a></li>
+<li><a href="#babydolls"><i class="fas fa-moon"></i> Baby Dolls</a></li>
+<li><a href="#promocoes"><i class="fas fa-tag"></i> Promoções</a></li>
+<li><a href="#depoimentos"><i class="fas fa-comment"></i> Depoimentos</a></li>
+<li><a href="#sobre"><i class="fas fa-info-circle"></i> Sobre Nós</a></li>
+<li><a href="#contato"><i class="fas fa-envelope"></i> Contato</a></li>
+</ul>
+</div>
+
+<section class="hero" id="inicio">
+<div class="hero-inner">
+<div class="hero-content">
+<span class="hero-tag">✨ Nova Coleção 2026</span>
+<h1>Desperte sua <span class="highlight">beleza</span> e <span class="highlight">confiança</span> com a Romance Lingerie</h1>
+<p>Peças exclusivas que valorizam sua feminilidade, conforto e autoestima. Enviamos para todo o Brasil com embalagem discreta e segura.</p>
+<a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Vi%20os%20produtos%20da%20Romance%20Lingerie%20e%20gostaria%20de%20fazer%20um%20pedido.%20%F0%9F%96%A4" class="btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i>Comprar pelo WhatsApp</a>
+<div class="hero-stats">
+<div class="stat-item"><div class="number">5K+</div><div class="label">Clientes Felizes</div></div>
+<div class="stat-item"><div class="number">200+</div><div class="label">Modelos Exclusivos</div></div>
+<div class="stat-item"><div class="number">4.9</div><div class="label">Avaliação Média</div></div>
+</div>
+</div>
+<div class="hero-images">
+<div class="hero-carousel" id="heroCarousel">
+<img src="https://images.unsplash.com/photo-1620799140408-ed5341cd2431?w=800&q=80" alt="Lingerie Romance" class="active">
+<img src="https://images.unsplash.com/photo-1582716401301-b2407dc7563d?w=800&q=80" alt="Conjunto Sensual">
+<img src="https://images.unsplash.com/photo-1617331721458-bd3bd3f9c7f8?w=800&q=80" alt="Baby Doll">
+<img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80" alt="Moda Íntima">
+<div class="hero-carousel-dots">
+<span class="dot active" data-slide="0"></span>
+<span class="dot" data-slide="1"></span>
+<span class="dot" data-slide="2"></span>
+<span class="dot" data-slide="3"></span>
+</div>
+</div>
+<div class="floating-card card-1"><i class="fas fa-truck"></i><span>Entrega Rápida</span></div>
+<div class="floating-card card-2"><i class="fas fa-shield-alt"></i><span>Compra Segura</span></div>
+</div>
+</div>
+</section>
+
+<section class="produtos" id="catalogo">
+<div class="section-header reveal">
+<h2>Nosso <span class="highlight">Catálogo</span></h2>
+<p>Descubra peças que vão transformar seus momentos especiais em experiências inesquecíveis</p>
+<div class="section-line"></div>
+</div>
+<div class="produtos-tabs reveal">
+<button class="tab-btn active" data-tab="todos">Todos</button>
+<button class="tab-btn" data-tab="conjuntos">Conjuntos</button>
+<button class="tab-btn" data-tab="babydolls">Baby Dolls</button>
+<button class="tab-btn" data-tab="promocoes">Promoções</button>
+</div>
+<div class="produtos-grid" id="produtosGrid">
+<div class="produto-card reveal" data-category="conjuntos">
+<span class="produto-badge">Mais Vendido</span>
+<div class="produto-img">
+<img src="https://images.unsplash.com/photo-1620799140408-ed5341cd2431?w=600&q=80" alt="Conjunto Elegance">
+<div class="produto-overlay"><a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Conjunto%20Elegance%20-%20R%24%20129%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a></div>
+</div>
+<div class="produto-info">
+<h3 class="produto-nome">Conjunto Elegance</h3>
+<div class="produto-preco">R$ 129,90</div>
+<a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Conjunto%20Elegance%20-%20R%24%20129%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a>
+</div>
+</div>
+<div class="produto-card reveal" data-category="conjuntos">
+<div class="produto-img">
+<img src="https://images.unsplash.com/photo-1582716401301-b2407dc7563d?w=600&q=80" alt="Conjunto Romance">
+<div class="produto-overlay"><a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Conjunto%20Romance%20-%20R%24%20149%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a></div>
+</div>
+<div class="produto-info">
+<h3 class="produto-nome">Conjunto Romance</h3>
+<div class="produto-preco">R$ 149,90</div>
+<a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Conjunto%20Romance%20-%20R%24%20149%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a>
+</div>
+</div>
+<div class="produto-card reveal" data-category="conjuntos">
+<span class="produto-badge">Novo</span>
+<div class="produto-img">
+<img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80" alt="Conjunto Luxo">
+<div class="produto-overlay"><a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Conjunto%20Luxo%20-%20R%24%20179%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a></div>
+</div>
+<div class="produto-info">
+<h3 class="produto-nome">Conjunto Luxo</h3>
+<div class="produto-preco">R$ 179,90</div>
+<a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Conjunto%20Luxo%20-%20R%24%20179%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a>
+</div>
+</div>
+<div class="produto-card reveal" data-category="babydolls">
+<span class="produto-badge">Exclusivo</span>
+<div class="produto-img">
+<img src="https://images.unsplash.com/photo-1617331721458-bd3bd3f9c7f8?w=600&q=80" alt="Baby Doll Sedução">
+<div class="produto-overlay"><a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Baby%20Doll%20Sedu%C3%A7%C3%A3o%20-%20R%24%20159%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a></div>
+</div>
+<div class="produto-info">
+<h3 class="produto-nome">Baby Doll Sedução</h3>
+<div class="produto-preco">R$ 159,90</div>
+<a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Baby%20Doll%20Sedu%C3%A7%C3%A3o%20-%20R%24%20159%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a>
+</div>
+</div>
+<div class="produto-card reveal" data-category="babydolls">
+<div class="produto-img">
+<img src="https://images.unsplash.com/photo-1564859228273-278a27851729?w=600&q=80" alt="Baby Doll Noite">
+<div class="produto-overlay"><a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Baby%20Doll%20Noite%20-%20R%24%20139%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a></div>
+</div>
+<div class="produto-info">
+<h3 class="produto-nome">Baby Doll Noite</h3>
+<div class="produto-preco">R$ 139,90</div>
+<a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Baby%20Doll%20Noite%20-%20R%24%20139%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a>
+</div>
+</div>
+<div class="produto-card reveal" data-category="promocoes">
+<span class="produto-badge">-30%</span>
+<div class="produto-img">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80" alt="Kit Especial">
+<div class="produto-overlay"><a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Kit%20Especial%20-%20R%24%20199%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a></div>
+</div>
+<div class="produto-info">
+<h3 class="produto-nome">Kit Especial</h3>
+<div class="produto-preco">R$ 199,90 <span class="old">R$ 289,90</span></div>
+<a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Kit%20Especial%20-%20R%24%20199%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a>
+</div>
+</div>
+<div class="produto-card reveal" data-category="promocoes">
+<span class="produto-badge">-20%</span>
+<div class="produto-img">
+<img src="https://images.unsplash.com/photo-1550614000-4b9519e02d48?w=600&q=80" alt="Conjunto Classic">
+<div class="produto-overlay"><a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Conjunto%20Classic%20-%20R%24%2099%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a></div>
+</div>
+<div class="produto-info">
+<h3 class="produto-nome">Conjunto Classic</h3>
+<div class="produto-preco">R$ 99,90 <span class="old">R$ 124,90</span></div>
+<a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Conjunto%20Classic%20-%20R%24%2099%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a>
+</div>
+</div>
+<div class="produto-card reveal" data-category="promocoes">
+<span class="produto-badge">-40%</span>
+<div class="produto-img">
+<img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=600&q=80" alt="Baby Doll Premium">
+<div class="produto-overlay"><a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Baby%20Doll%20Premium%20-%20R%24%20119%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a></div>
+</div>
+<div class="produto-info">
+<h3 class="produto-nome">Baby Doll Premium</h3>
+<div class="produto-preco">R$ 119,90 <span class="old">R$ 199,90</span></div>
+<a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Gostaria%20de%20comprar%20o%20Baby%20Doll%20Premium%20-%20R%24%20119%2C90" class="btn-comprar" target="_blank"><i class="fab fa-whatsapp"></i>Comprar no WhatsApp</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="por-que" id="porque">
+<div class="section-header reveal">
+<h2>Por que escolher a <span class="highlight">Romance Lingerie?</span></h2>
+<p>Experiência única de compra com produtos que transformam sua autoestima</p>
+<div class="section-line"></div>
+</div>
+<div class="features-grid">
+<div class="feature-card reveal"><div class="feature-icon"><i class="fas fa-gem"></i></div><h3>Produtos de Alta Qualidade</h3><p>Peças confeccionadas com tecidos premium, acabamento impecável e durabilidade garantida.</p></div>
+<div class="feature-card reveal"><div class="feature-icon"><i class="fas fa-heart"></i></div><h3>Conforto e Sensualidade</h3><p>Design que une o melhor dos dois mundos: sensualidade irresistível e conforto para o dia a dia.</p></div>
+<div class="feature-card reveal"><div class="feature-icon"><i class="fas fa-star"></i></div><h3>Modelos Exclusivos</h3><p>Coleções limitadas e peças exclusivas que você não encontra em nenhum outro lugar.</p></div>
+<div class="feature-card reveal"><div class="feature-icon"><i class="fas fa-user-headset"></i></div><h3>Atendimento Personalizado</h3><p>Equipe dedicada para ajudar você a encontrar a peça perfeita para cada momento especial.</p></div>
+<div class="feature-card reveal"><div class="feature-icon"><i class="fas fa-shipping-fast"></i></div><h3>Entrega Rápida</h3><p>Envio para todo o Brasil com rastreamento e embalagem discreta para sua privacidade.</p></div>
+<div class="feature-card reveal"><div class="feature-icon"><i class="fas fa-palette"></i></div><h3>Peças para Todos os Estilos</h3><p>Do clássico ao ousado, temos opções para todos os gostos e ocasiões.</p></div>
+</div>
+</section>
+
+<section class="depoimentos" id="depoimentos">
+<div class="section-header reveal">
+<h2>O que nossas <span class="highlight">clientes</span> dizem</h2>
+<p>Avaliações reais de mulheres que já experimentaram a qualidade Romance Lingerie</p>
+<div class="section-line"></div>
+</div>
+<div class="depoimentos-carousel reveal">
+<div class="depoimentos-wrapper">
+<div class="depoimento-card"><div class="stars">⭐⭐⭐⭐⭐</div><p class="depoimento-text">"Simplesmente amei! A qualidade do tecido é incrível e o caimento é perfeito. Já fiz 3 compras e todas chegaram super rápido. Recomendo demais!"</p><div class="depoimento-author"><div class="author-avatar">AM</div><div class="author-info"><h4>Ana Maria</h4><span>Belém, PA</span></div></div></div>
+<div class="depoimento-card"><div class="stars">⭐⭐⭐⭐⭐</div><p class="depoimento-text">"O atendimento é maravilhoso, me ajudaram a escolher o tamanho certo. As peças são lindas e o conforto é surreal. Virei cliente fiel!"</p><div class="depoimento-author"><div class="author-avatar">JF</div><div class="author-info"><h4>Juliana Ferreira</h4><span>São Paulo, SP</span></div></div></div>
+<div class="depoimento-card"><div class="stars">⭐⭐⭐⭐⭐</div><p class="depoimento-text">"Comprei um baby doll e um conjunto, ambos de altíssima qualidade. A embalagem é super discreta e a entrega foi mais rápida do que o previsto. Nota 10!"</p><div class="depoimento-author"><div class="author-avatar">CS</div><div class="author-info"><h4>Camila Santos</h4><span>Rio de Janeiro, RJ</span></div></div></div>
+<div class="depoimento-card"><div class="stars">⭐⭐⭐⭐⭐</div><p class="depoimento-text">"A variedade de modelos é impressionante. Encontrei peças que nunca vi em outras lojas. O preço é justo pela qualidade que entregam. Super satisfeita!"</p><div class="depoimento-author"><div class="author-avatar">LP</div><div class="author-info"><h4>Larissa Pereira</h4><span>Fortaleza, CE</span></div></div></div>
+<div class="depoimento-card"><div class="stars">⭐⭐⭐⭐⭐</div><p class="depoimento-text">"Minha autoestima mudou completamente depois que comecei a usar as peças da Romance. Conforto, beleza e sensualidade em cada detalhe. Maravilhoso!"</p><div class="depoimento-author"><div class="author-avatar">BO</div><div class="author-info"><h4>Bruna Oliveira</h4><span>Salvador, BA</span></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="instagram" id="instagram">
+<div class="section-header reveal">
+<h2>Siga-nos no <span class="highlight">Instagram</span></h2>
+<p>@_romance_lingerie__seu_poder_e</p>
+<div class="section-line"></div>
+</div>
+<div class="instagram-grid reveal">
+<div class="insta-item"><img src="https://images.unsplash.com/photo-1620799140408-ed5341cd2431?w=400&h=400&fit=crop" alt="Instagram 1"><div class="insta-overlay"><i class="fab fa-instagram"></i></div></div>
+<div class="insta-item"><img src="https://images.unsplash.com/photo-1582716401301-b2407dc7563d?w=400&h=400&fit=crop" alt="Instagram 2"><div class="insta-overlay"><i class="fab fa-instagram"></i></div></div>
+<div class="insta-item"><img src="https://images.unsplash.com/photo-1617331721458-bd3bd3f9c7f8?w=400&h=400&fit=crop" alt="Instagram 3"><div class="insta-overlay"><i class="fab fa-instagram"></i></div></div>
+<div class="insta-item"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&h=400&fit=crop" alt="Instagram 4"><div class="insta-overlay"><i class="fab fa-instagram"></i></div></div>
+<div class="insta-item"><img src="https://images.unsplash.com/photo-1564859228273-278a27851729?w=400&h=400&fit=crop" alt="Instagram 5"><div class="insta-overlay"><i class="fab fa-instagram"></i></div></div>
+<div class="insta-item"><img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&h=400&fit=crop" alt="Instagram 6"><div class="insta-overlay"><i class="fab fa-instagram"></i></div></div>
+</div>
+<div class="instagram-cta reveal">
+<a href="https://instagram.com/_romance_lingerie__seu_poder_e" class="btn-instagram" target="_blank"><i class="fab fa-instagram"></i>Ver mais no Instagram</a>
+</div>
+</section>
+
+<section class="sobre" id="sobre">
+<div class="sobre-inner">
+<div class="sobre-img reveal"><img src="https://images.unsplash.com/photo-1582716401301-b2407dc7563d?w=800&h=600&fit=crop" alt="Sobre Romance Lingerie"></div>
+<div class="sobre-content reveal">
+<h2>Sobre a <span class="highlight">Romance Lingerie</span></h2>
+<p>A Romance Lingerie nasceu da paixão por celebrar a feminilidade e empoderar mulheres através da moda íntima. Acreditamos que cada mulher merece se sentir linda, confiante e poderosa todos os dias.</p>
+<p>Nossa missão é oferecer peças de alta qualidade que combinem conforto, sensualidade e elegância, com atendimento personalizado e entrega rápida para todo o Brasil.</p>
+<div class="sobre-stats">
+<div class="sobre-stat"><div class="num">5+</div><div class="txt">Anos no Mercado</div></div>
+<div class="sobre-stat"><div class="num">500+</div><div class="txt">Clientes Satisfeitas</div></div>
+<div class="sobre-stat"><div class="num">100%</div><div class="txt">Satisfação</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="contato" id="contato">
+<div class="section-header reveal">
+<h2>Entre em <span class="highlight">Contato</span></h2>
+<p>Estamos aqui para ajudar você a encontrar a peça perfeita</p>
+<div class="section-line"></div>
+</div>
+<div class="contato-inner">
+<div class="contato-info reveal">
+<h2>Fale Conosco</h2>
+<div class="contato-item"><i class="fab fa-whatsapp"></i><div><h4>WhatsApp</h4><a href="https://wa.me/5591985124039" target="_blank">(91) 98512-4039</a></div></div>
+<div class="contato-item"><i class="fab fa-instagram"></i><div><h4>Instagram</h4><a href="https://instagram.com/_romance_lingerie__seu_poder_e" target="_blank">@_romance_lingerie__seu_poder_e</a></div></div>
+<div class="contato-item"><i class="fas fa-truck"></i><div><h4>Entrega</h4><span>Enviamos para todo o Brasil</span></div></div>
+<div class="contato-item"><i class="fas fa-clock"></i><div><h4>Atendimento</h4><span>Segunda a Sábado, 9h às 20h</span></div></div>
+</div>
+<div class="contato-form reveal">
+<h3>Envie uma mensagem</h3>
+<form id="contactForm">
+<div class="form-group"><label for="nome">Nome</label><input type="text" id="nome" name="nome" required placeholder="Seu nome"></div>
+<div class="form-group"><label for="email">E-mail</label><input type="email" id="email" name="email" required placeholder="seu@email.com"></div>
+<div class="form-group"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" required placeholder="Como podemos ajudar?"></textarea></div>
+<button type="submit" class="btn-submit">Enviar Mensagem</button>
+</form>
+</div>
+</div>
+</section>
+
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-brand">
+<h3>Romance Lingerie</h3>
+<p>Desperte sua beleza e confiança com peças exclusivas de alta qualidade. Sua autoestima merece o melhor.</p>
+<div class="footer-social">
+<a href="https://instagram.com/_romance_lingerie__seu_poder_e" target="_blank"><i class="fab fa-instagram"></i></a>
+<a href="https://wa.me/5591985124039" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+</div>
+</div>
+<div class="footer-col">
+<h4>Links Rápidos</h4>
+<ul>
+<li><a href="#inicio">Início</a></li>
+<li><a href="#catalogo">Catálogo</a></li>
+<li><a href="#sobre">Sobre Nós</a></li>
+<li><a href="#contato">Contato</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>Categorias</h4>
+<ul>
+<li><a href="#conjuntos">Conjuntos</a></li>
+<li><a href="#babydolls">Baby Dolls</a></li>
+<li><a href="#promocoes">Promoções</a></li>
+<li><a href="#">Lançamentos</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>Contato</h4>
+<ul>
+<li><a href="https://wa.me/5591985124039" target="_blank">WhatsApp: (91) 98512-4039</a></li>
+<li><a href="https://instagram.com/_romance_lingerie__seu_poder_e" target="_blank">@_romance_lingerie__seu_poder_e</a></li>
+<li><span>Envio para todo o Brasil</span></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2026 Romance Lingerie – Seu Poder é… Todos os direitos reservados.</p>
+</div>
+</footer>
+
+<div class="whatsapp-float">
+<a href="https://wa.me/5591985124039?text=Ol%C3%A1%21%20Vi%20os%20produtos%20da%20Romance%20Lingerie%20e%20gostaria%20de%20fazer%20um%20pedido.%20%F0%9F%96%A4" target="_blank"><i class="fab fa-whatsapp"></i><span>Fale Conosco</span></a>
+</div>
+
+<button class="back-to-top" id="backToTop" title="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+
+<script>
+// Menu Mobile
+const menuToggle=document.getElementById('menuToggle');
+const mobileMenu=document.getElementById('mobileMenu');
+const menuClose=document.getElementById('menuClose');
+const overlay=document.getElementById('overlay');
+
+function openMenu(){mobileMenu.classList.add('open');overlay.classList.add('active');document.body.style.overflow='hidden'}
+function closeMenu(){mobileMenu.classList.remove('open');overlay.classList.remove('active');document.body.style.overflow=''}
+
+menuToggle.addEventListener('click',openMenu);
+menuClose.addEventListener('click',closeMenu);
+overlay.addEventListener('click',closeMenu);
+
+// Fechar menu ao clicar nos links
+mobileMenu.querySelectorAll('a').forEach(link=>{link.addEventListener('click',closeMenu)});
+
+// Header scroll
+const header=document.getElementById('header');
+window.addEventListener('scroll',()=>{if(window.scrollY>50){header.classList.add('scrolled')}else{header.classList.remove('scrolled')}});
+
+// Hero Carousel
+const heroImages=document.querySelectorAll('.hero-carousel img');
+const dots=document.querySelectorAll('.dot');
+let currentSlide=0;
+
+function showSlide(index){
+heroImages.forEach((img,i)=>{img.classList.toggle('active',i===index)});
+dots.forEach((dot,i)=>{dot.classList.toggle('active',i===index)});
+currentSlide=index;
+}
+
+function nextSlide(){showSlide((currentSlide+1)%heroImages.length)}
+setInterval(nextSlide,5000);
+
+dots.forEach((dot,index)=>{dot.addEventListener('click',()=>showSlide(index))});
+
+// Tabs de Produtos
+const tabBtns=document.querySelectorAll('.tab-btn');
+const produtoCards=document.querySelectorAll('.produto-card');
+
+tabBtns.forEach(btn=>{
+btn.addEventListener('click',()=>{
+tabBtns.forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+const tab=btn.dataset.tab;
+produtoCards.forEach(card=>{
+if(tab==='todos'||card.dataset.category===tab){
+card.style.display='block';
+setTimeout(()=>card.style.opacity='1',10);
+}else{
+card.style.opacity='0';
+setTimeout(()=>card.style.display='none',300);
+}
+});
+});
+});
+
+// Scroll Reveal
+const revealElements=document.querySelectorAll('.reveal');
+const revealObserver=new IntersectionObserver((entries)=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('active');
+revealObserver.unobserve(entry.target);
+}
+});
+},{threshold:0.1});
+
+revealElements.forEach(el=>revealObserver.observe(el));
+
+// Back to Top
+const backToTop=document.getElementById('backToTop');
+window.addEventListener('scroll',()=>{
+if(window.scrollY>500){backToTop.classList.add('visible')}else{backToTop.classList.remove('visible')}
+});
+backToTop.addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'})});
+
+// Dark Mode
+const themeToggle=document.getElementById('themeToggle');
+const themeIcon=themeToggle.querySelector('i');
+
+themeToggle.addEventListener('click',()=>{
+document.body.toggleAttribute('data-theme');
+if(document.body.hasAttribute('data-theme')){
+themeIcon.classList.remove('fa-moon');
+themeIcon.classList.add('fa-sun');
+}else{
+themeIcon.classList.remove('fa-sun');
+themeIcon.classList.add('fa-moon');
+}
+});
+
+// Formulário de Contato
+document.getElementById('contactForm').addEventListener('submit',function(e){
+e.preventDefault();
+const nome=document.getElementById('nome').value;
+const email=document.getElementById('email').value;
+const mensagem=document.getElementById('mensagem').value;
+const whatsappUrl=`https://wa.me/5591985124039?text=Ol%C3%A1%21%20Meu%20nome%20%C3%A9%20${encodeURIComponent(nome)}%20(${encodeURIComponent(email)}).%20${encodeURIComponent(mensagem)}`;
+window.open(whatsappUrl,'_blank');
+});
+
+// Smooth scroll para links internos
+document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+anchor.addEventListener('click',function(e){
+e.preventDefault();
+const target=document.querySelector(this.getAttribute('href'));
+if(target){
+target.scrollIntoView({behavior:'smooth',block:'start'});
+}
+});
+});
+</script>
+</body>
+</html>
